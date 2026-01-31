@@ -1,0 +1,129 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+/*ATENEA - estilo corporativo*/
+
+
+.atenea-navbar {
+    background: linear-gradient(90deg, #f3ede4, #e8ddcf);
+}
+
+.atenea-brand {
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #5a4a3f !important;
+}
+
+.atenea-subtitle {
+    font-size: 0.9rem;
+    color: #6b5b4f;
+}
+
+.atenea-author {
+    font-size: 0.85rem;
+    color: #6b5b4f;
+}
+
+/* Contenedor principal */
+body {
+    background-color: #f7f4ef;
+}
+
+/* Footer */
+.atenea-footer {
+    background-color: #f3ede4;
+    color: #6b5b4f;
+}
+
+/* Botones principales */
+.btn-primary {
+    background-color: #bfa88a;
+    border-color: #bfa88a;
+}
+
+    .btn-primary:hover {
+        background-color: #a89276;
+        border-color: #a89276;
+    }
+
+/* Botón secundario */
+.btn-secondary {
+    background-color: #d8cbb8;
+    border-color: #d8cbb8;
+    color: #4f4238;
+}
+
+    .btn-secondary:hover {
+        background-color: #c7b7a2;
+        border-color: #c7b7a2;
+        color: #4f4238;
+    }
+
+/* Tarjetas visuales (para formularios y bloques) */
+.card,
+.table {
+    background-color: #ffffff;
+    border-radius: 12px;
+}
+
+/* Botón corporativo ATENEA */
+.btn-atenea {
+    background-color: #bfa88a;
+    border: 1px solid #bfa88a;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 0.35rem 0.8rem;
+    font-size: 0.85rem;
+}
+
+    .btn-atenea:hover {
+        background-color: #a89276;
+        border-color: #a89276;
+        color: #ffffff;
+    }
+
+/* Botón secundario */
+.btn-atenea-outline {
+    background-color: transparent;
+    border: 1px solid #bfa88a;
+    color: #6b5b4f;
+    border-radius: 8px;
+    padding: 0.35rem 0.8rem;
+    font-size: 0.85rem;
+}
+
+    .btn-atenea-outline:hover {
+        background-color: #f3ede4;
+        color: #5a4a3f;
+    }
+
+.progress {
+    background-color: #e9e2d8;
+    border-radius: 10px;
+}
+
+.progress-bar {
+    background-color: #bfa88a;
+    color: #4f4238;
+    font-weight: 600;
+}

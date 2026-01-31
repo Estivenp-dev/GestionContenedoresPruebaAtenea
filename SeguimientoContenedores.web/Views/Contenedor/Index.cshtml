@@ -1,0 +1,45 @@
+﻿@using SeguimientoContenedores.web.ViewModel
+@model List<ListaContenedoresViewModel>
+
+<h2>Contenedores</h2>
+
+<p>
+    <a asp-action="Create"
+       class="btn btn-atenea mb-3">
+        + Crear contenedor
+    </a>
+
+</p>
+
+
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Número</th>
+            <th>Paso actual</th>
+            <th>Estado</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.NumeroContenedor</td>
+                <td>@item.PasoActual</td>
+                <td>@item.Estado</td>
+                <td>
+
+                    <a asp-action="Details"
+                       asp-route-id="@item.Id"
+                       class="btn btn-sm btn-atenea-outline">
+                        Detalle
+                    </a>
+
+
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

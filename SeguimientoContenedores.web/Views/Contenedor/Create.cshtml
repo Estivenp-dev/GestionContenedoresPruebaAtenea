@@ -1,0 +1,19 @@
+﻿@model SeguimientoContenedores.web.ViewModel.CrearContenedorViewModel
+
+<h2>Crear contenedor</h2>
+
+<form asp-action="Create" method="post">
+
+    <div class="mb-3">
+        <label asp-for="NumeroContenedor"></label>
+        <input asp-for="NumeroContenedor" class="form-control" />
+        <span asp-validation-for="NumeroContenedor" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Guardar</button>
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
